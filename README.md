@@ -2,6 +2,8 @@
 
 A dark Omarchy theme in the colours of macOS: Apple's dark-mode system palette, the blue `#0A84FF` accent, translucent "glass" menus, launcher and notifications, and five California landscapes in the spirit of the classic Mac wallpapers.
 
+![Aluminium preview](preview.png)
+
 ```bash
 omarchy theme install https://github.com/edva-code/omarchy-aluminium-theme
 ```
